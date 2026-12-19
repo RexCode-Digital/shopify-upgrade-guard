@@ -91,6 +91,7 @@ Scans are offline and do not call Shopify or execute application code. A match i
 - [Getting started](docs/getting-started.md)
 - [CLI and rule behaviour](docs/cli.md)
 - [Configuration and baselines](docs/configuration.md)
+- [GitHub Action guide](docs/github-action.md) — failure thresholds and new-only checks.
 - [2027-01 migration research](docs/2027-01-migration.md)
 - [Release process](docs/release-process.md)
 
