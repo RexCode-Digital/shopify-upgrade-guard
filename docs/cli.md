@@ -8,8 +8,8 @@ Requires Node.js 22 or later. After installing the package, run commands with `n
 | --- | --- |
 | `--target YYYY-MM` | Shopify API version to evaluate. Defaults to the latest stable version in the bundled data. |
 | `--path DIR` | Repository directory to scan. Defaults to the current directory. |
-| `--format human\|json\|sarif` | Output format. Defaults to `human`. |
-| `--fail-on never\|error\|warning\|info` | Failure threshold. Defaults to `never`; `warning` fails on warnings and errors, `error` on errors, and `info` on any finding. |
+| `--format human | json | sarif` | Output format. Defaults to `human`. |
+| `--fail-on never | error | warning | info` | Failure threshold. Defaults to `never`; `warning` fails on warnings and errors, `error` on errors, and `info` on any finding. |
 | `--base-ref REF` | Compare findings with a Git base reference available in the local repository. |
 | `--fail-on-new` | Apply the failure threshold only to findings introduced since the Git base. Requires a successful comparison. |
 | `--exclude GLOB` | Exclude a repository-relative path pattern. Can be repeated. |
